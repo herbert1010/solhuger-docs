@@ -1,0 +1,17 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: SolHuger
+  structure:
+    - type: section
+      key: documentation
+      title: Documentation
+      path: documentation
+      default: true
+      children:
+        - type: space
+          key: solhuger-gitbook
+          title: solhuger-gitbook
+          path: docs
+          default: true
+          content:
+            directory: ./
