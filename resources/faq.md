@@ -6,6 +6,9 @@ Solana is our main focus. We also build on Ethereum, Base and BSC, and can bring
 **What products can you build?**
 Presale platforms, staking, DEXs, crypto games, launchpads and trading or analytics bots.
 
+**What are AI training services?**
+Human data work for companies building AI: labeling data, evaluating model outputs and reviewing technical content. We take projects directly from clients under a written contract. See AI Training Services.
+
 **Do you handle the whole stack?**
 Yes. Smart contracts, backend and frontend are built in-house by one team.
 

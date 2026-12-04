@@ -11,6 +11,7 @@
 ## Products & Services
 
 * [Overview](products/README.md)
+* [AI Training Services](products/ai-training.md)
 * [Token Presale Platforms](products/presale.md)
 * [Staking Platforms](products/staking.md)
 * [DEX Development](products/dex.md)
